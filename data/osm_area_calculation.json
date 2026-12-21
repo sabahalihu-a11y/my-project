@@ -1,0 +1,23 @@
+{
+  "osm_way": 514544364,
+  "points_incl_close": 32,
+  "geodesic_wgs84_m2": 3499181.54,
+  "geodesic_perimeter_m": 7947.75,
+  "utm38n_m2": 3499344.65,
+  "utm38n_perimeter_m": 7947.94,
+  "utm_bounds_minE_minN_maxE_maxN": [
+    313766.62,
+    4080398.34,
+    315678.74,
+    4083348.34
+  ],
+  "width_ew_m": 1912.1,
+  "height_ns_m": 2950.0,
+  "bbox_rect_km2": 5.6408,
+  "dunam_standard_m2": 2500,
+  "osm_m2": 3499181.54,
+  "osm_ha": 349.9182,
+  "osm_km2": 3.499182,
+  "osm_dunam2500": 1399.67,
+  "dist_malta_centre_to_presidency_m": 5951.3
+}
